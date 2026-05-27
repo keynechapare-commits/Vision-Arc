@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog - VisionArc Studio</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/blog.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="navbar-brand">
+                <a href="index.html">VisionArc Studio</a>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="portfolio.html">Portfolio</a></li>
+                <li><a href="blog.html" class="active">Blog</a></li>
+                <li><a href="index.html#contact" class="btn-nav">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Architectural Blog</h1>
+            <p>Design trends, tips, and insights for architects and design enthusiasts</p>
+        </div>
+    </section>
+
+    <!-- Search Bar -->
+    <section class="blog-search">
+        <div class="container">
+            <form id="searchForm" class="search-form">
+                <input type="text" id="searchInput" placeholder="Search articles..." class="search-input">
+                <button type="submit" class="search-btn">Search</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Blog Categories Filter -->
+    <section class="blog-categories">
+        <div class="container">
+            <h3>Categories</h3>
+            <div class="category-buttons">
+                <button class="category-btn active" data-category="all">All Articles</button>
+                <button class="category-btn" data-category="design-trends">Design Trends</button>
+                <button class="category-btn" data-category="sustainability">Sustainability</button>
+                <button class="category-btn" data-category="cad-tips">CAD Tips</button>
+                <button class="category-btn" data-category="interior-design">Interior Design</button>
+                <button class="category-btn" data-category="smart-homes">Smart Homes</button>
+                <button class="category-btn" data-category="construction">Construction</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Article -->
+    <section class="featured-article">
+        <div class="container">
+            <div class="featured-content">
+                <div class="featured-image">
+                    <div class="placeholder-image" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); height: 300px;"></div>
+                </div>
+                <div class="featured-text">
+                    <span class="featured-badge">Featured</span>
+                    <h2>Minimalist Architecture Trends 2026</h2>
+                    <p>Explore the latest trends in minimalist architectural design and how they're reshaping modern spaces. From clean lines to sustainable materials, discover what defines contemporary minimalism.</p>
+                    <div class="article-meta">
+                        <span class="author">By Sarah Chen</span>
+                        <span class="date">May 10, 2026</span>
+                        <span class="read-time">8 min read</span>
+                    </div>
+                    <a href="#" class="btn btn-primary">Read Full Article</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Blog Posts Grid -->
+    <section class="blog-posts">
+        <div class="container">
+            <h2 class="section-title">Latest Articles</h2>
+            <div class="posts-grid">
+                <!-- Post 1 -->
+                <article class="blog-post">
+                    <div class="post-image">
+                        <div class="placeholder-image" style="background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%)"></div>
+                    </div>
+                    <div class="post-content">
+                        <span class="post-category">Design Trends</span>
+                        <h3><a href="#">Minimalist Architecture Trends 2026</a></h3>
+                        <p>Explore the latest trends in minimalist architectural design and how they're shaping modern spaces. Clean lines, functionality, and sustainable materials define contemporary minimalism.</p>
+                        <div class="post-meta">
+                            <span class="post-author">By Sarah Chen</span>
+                            <span class="post-date">May 10, 2026</span>
+                        </div>
+                        <a href="#" class="read-more">Read More →</a>
+                    </div>
+                </article>
+
+                <!-- Post 2 -->
+                <article class="blog-post">
+                    <div class="post-image">
+                        <div class="placeholder-image" style="background: linear-gradient(135deg, #ff9a56 0%, #ff6a88 100%)"></div>
+                    </div>
+                    <div class="post-content">
+                        <span class="post-category">Sustainability</span>
+                        <h3><a href="#">Sustainable Building Materials Guide</a></h3>
+                        <p>Discover eco-friendly materials that are transforming the architecture industry. From bamboo to recycled steel, learn about sustainable options for your next project.</p>
+                        <div class="post-meta">
+                            <span class="post-author">By Michael Torres</span>
+                            <span class="post-date">May 8, 2026</span>
+                        </div>
+                        <a href="#" class="read-more">Read More →</a>
+                    </div>
+                </article>
+
+                <!-- Post 3 -->
+                <article class="blog-post">
+                    <div class="post-image">
+                        <div class="placeholder-image" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%)"></div>
+                    </div>
+                    <div class="post-content">
+                        <span class="post-category">CAD Tips</span>
+                        <h3><a href="#">Advanced CAD Techniques for Modern Design</a></h3>
+                        <p>Master advanced CAD techniques that will elevate your architectural drawings. Learn shortcuts, best practices, and time-saving methods used by professionals.</p>
+                        <div class="post-meta">
+                            <span class="post-author">By James Wilson</span>
+                            <span class="post-date">May 5, 2026</span>
+                        </div>
+                        <a href="#" class="read-more">Read More →</a>
+                    </div>
+                </article>
+
+                <!-- Post 4 -->
+                <article class="blog-post">
+                    <div class="post-image">
+                        <div class="placeholder-image" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%)"></div>
+                    </div>
+                    <div class="post-content">
+                        <span class="post-category">Interior Design</span>
+                        <h3><a href="#">Creating Functional Spaces with Limited Square Footage</a></h3>
+                        <p>Interior design strategies for small spaces. Learn how to maximize functionality and aesthetics in apartments, studios, and compact homes.</p>
+                        <div class="post-meta">
+                            <span class="post-author">By Emma Rodriguez</span>
+                            <span class="post-date">May 1, 2026</span>
+                        </div>
+                        <a href="#" class="read-more">Read More →</a>
+                    </div>
+                </article>
+
+                <!-- Post 5 -->
+                <article class="blog-post">
+                    <div class="post-image">
+                        <div class="placeholder-image" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%)"></div>
+                    </div>
+                    <div class="post-content">
+                        <span class="post-category">Smart Homes</span>
+                        <h3><a href="#">Integrating Smart Home Technology in Modern Designs</a></h3>
+                        <p>Explore how smart home technology can be seamlessly integrated into contemporary architectural designs for enhanced comfort and efficiency.</p>
+                        <div class="post-meta">
+                            <span class="post-author">By David Kim</span>
+                            <span class="post-date">April 28, 2026</span>
+                        </div>
+                        <a href="#" class="read-more">Read More →</a>
+                    </div>
+                </article>
+
+                <!-- Post 6 -->
+                <article class="blog-post">
+                    <div class="post-image">
+                        <div class="placeholder-image" style="background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%)"></div>
+                    </div>
+                    <div class="post-content">
+                        <span class="post-category">Construction</span>
+                        <h3><a href="#">Construction Planning: From Design to Build</a></h3>
+                        <p>A comprehensive guide to construction planning and execution. Learn the essential steps from preliminary design through to project completion.</p>
+                        <div class="post-meta">
+                            <span class="post-author">By Patricia Gonzalez</span>
+                            <span class="post-date">April 25, 2026</span>
+                        </div>
+                        <a href="#" class="read-more">Read More →</a>
+                    </div>
+                </article>
+
+                <!-- Post 7 -->
+                <article class="blog-post">
+                    <div class="post-image">
+                        <div class="placeholder-image" style="background: linear-gradient(135deg, #ff9a56 0%, #ff6a88 100%)"></div>
+                    </div>
+                    <div class="post-content">
+                        <span class="post-category">Design Trends</span>
+                        <h3><a href="#">Biophilic Design: Bringing Nature Into Architecture</a></h3>
+                        <p>Discover the growing trend of biophilic design that integrates natural elements into built environments for improved well-being and sustainability.</p>
+                        <div class="post-meta">
+                            <span class="post-author">By Sarah Chen</span>
+                            <span class="post-date">April 22, 2026</span>
+                        </div>
+                        <a href="#" class="read-more">Read More →</a>
+                    </div>
+                </article>
+
+                <!-- Post 8 -->
+                <article class="blog-post">
+                    <div class="post-image">
+                        <div class="placeholder-image" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%)"></div>
+                    </div>
+                    <div class="post-content">
+                        <span class="post-category">Sustainability</span>
+                        <h3><a href="#">Energy-Efficient Design Principles for Buildings</a></h3>
+                        <p>Learn how to design buildings that are environmentally responsible and cost-effective. Explore LEED certification and green building standards.</p>
+                        <div class="post-meta">
+                            <span class="post-author">By Michael Torres</span>
+                            <span class="post-date">April 19, 2026</span>
+                        </div>
+                        <a href="#" class="read-more">Read More →</a>
+                    </div>
+                </article>
+
+                <!-- Post 9 -->
+                <article class="blog-post">
+                    <div class="post-image">
+                        <div class="placeholder-image" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%)"></div>
+                    </div>
+                    <div class="post-content">
+                        <span class="post-category">CAD Tips</span>
+                        <h3><a href="#">BIM Workflow: Streamlining Architectural Projects</a></h3>
+                        <p>Building Information Modeling (BIM) is revolutionizing how architects work. Learn how to implement BIM workflows in your projects for better collaboration and efficiency.</p>
+                        <div class="post-meta">
+                            <span class="post-author">By James Wilson</span>
+                            <span class="post-date">April 16, 2026</span>
+                        </div>
+                        <a href="#" class="read-more">Read More →</a>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pagination -->
+    <section class="pagination-section">
+        <div class="container">
+            <div class="pagination">
+                <a href="#" class="page-btn active">1</a>
+                <a href="#" class="page-btn">2</a>
+                <a href="#" class="page-btn">3</a>
+                <a href="#" class="page-btn next">Next →</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="newsletter">
+        <div class="container">
+            <div class="newsletter-content">
+                <h2>Stay Updated on Design Trends</h2>
+                <p>Subscribe to our newsletter for the latest architectural insights, design tips, and project updates delivered to your inbox.</p>
+                <form class="newsletter-form" id="blogNewsletterForm">
+                    <input type="email" placeholder="Enter your email" required>
+                    <button type="submit" class="btn btn-primary">Subscribe</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>VisionArc Studio</h4>
+                    <p>Creating innovative architectural designs that transform spaces and inspire communities.</p>
+                    <div class="social-links">
+                        <a href="#" title="Facebook">f</a>
+                        <a href="#" title="Twitter">𝕏</a>
+                        <a href="#" title="Instagram">📷</a>
+                        <a href="#" title="LinkedIn">in</a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="portfolio.html">Portfolio</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Resources</h4>
+                    <ul>
+                        <li><a href="blog.html">Blog</a></li>
+                        <li><a href="index.html#contact">Contact</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="services.html">CAD Drafting</a></li>
+                        <li><a href="services.html">3D Visualization</a></li>
+                        <li><a href="services.html">Interior Design</a></li>
+                        <li><a href="services.html">Sustainable Design</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 VisionArc Studio. All rights reserved. | Designed with elegance and precision.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/blog.js"></script>
+</body>
+</html>
